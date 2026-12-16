@@ -1,12 +1,14 @@
 {
   "name": "Kiosk Kalimera",
   "short_name": "Kiosk Kalimera",
-  "start_url": "./",
+  "start_url": "https://kioskkalimera.github.io/kiosk-kalimera/",
+  "scope": "https://kioskkalimera.github.io/kiosk-kalimera/",
   "display": "standalone",
   "background_color": "#F5D8B2",
   "theme_color": "#F2E8D8",
   "icons": [
-    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
-    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+    { "src": "https://kioskkalimera.github.io/kiosk-kalimera/kk-180.png?v=2", "sizes": "180x180", "type": "image/png", "purpose": "any" },
+    { "src": "https://kioskkalimera.github.io/kiosk-kalimera/kk-192.png?v=2", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "https://kioskkalimera.github.io/kiosk-kalimera/kk-512.png?v=2", "sizes": "512x512", "type": "image/png", "purpose": "any" }
   ]
 }
