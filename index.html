@@ -18,7 +18,7 @@ html,body{margin:0;height:100%;background:#F2E8D8;color:#3A2A1F;font-family:-app
 .laden{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
 .mono{width:64px;height:64px;border-radius:16px;border:2px solid currentColor;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:22px}
 </style>
-<style>html,body{touch-action:manipulation;-webkit-text-size-adjust:100%}</style>
+<style>html,body{overscroll-behavior:none;touch-action:manipulation;-webkit-text-size-adjust:100%}</style>
 <script>
 // Kein Zoomen mit zwei Fingern (iPhone ignoriert user-scalable allein)
 ['gesturestart','gesturechange','gestureend'].forEach(function (n) { document.addEventListener(n, function (e) { e.preventDefault(); }, { passive: false }); });
